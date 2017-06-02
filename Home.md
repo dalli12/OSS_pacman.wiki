@@ -18,24 +18,8 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * [User Guide](https://github.com/ekdud014/OSS_pacman/wiki/User-Guide)
   - How to execute
   - How to play
-* [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute)
-  - Fork this project.
-  - Check our [Help wanted](https://github.com/ekdud014/OSS_pacman/projects/1)
-  - Create your branch name prefix_function&num_youname (refer [issue#30](https://github.com/ekdud014/OSS_pacman/issues/30))
-  - Pull requests us! 
+* [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute) 
 * Core Team
-  * Dayoung Park(team leader)  
-    * <ekdud014@naver.com>
-    * https://github.com/ekdud014
-  * Sojeong Lee
-    * <angel5164312@naver.com>
-    * https://github.com/SojeongLee
-  * Seungyeon Lee
-    * <yeondiary@gmail.com>
-    * https://github.com/Seungyeon-Lee
-  * Yeji Rha
-    * <qpab7722@gamil.com>
-    * https://github.com/qpab7722
 
 ## Mics
 * [F.A.Q(Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q(Frequently-Asked-Questions))
