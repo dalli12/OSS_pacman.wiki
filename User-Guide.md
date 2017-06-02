@@ -1,7 +1,10 @@
 ## How to execute
 Download all the files
+
 'git clone https://github.com/ekdud014/OSS_pacman.git'
+
 Put it on your project
+
 #### Windows
 
 #### MAC OS
