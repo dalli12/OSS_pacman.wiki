@@ -7,44 +7,45 @@
 팀장 박다영 학생의 Issues 작성 ‘License 문의’ → GPL 3.0을 사용한다는 답변을 받음. </p>
 
 ## 2017. 05. 02
-나예지 : updateMonster, keyPressed, display, keyUp 
-이소정 : reshape, resetGame, resultsDisplay, drawpacman
-이승연 : drawFood, gameOver, init, drawLaberynth
-박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen
-소스 코드 분석. 각자 함수를 맡아서 코드 분석.
-main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석하기로 결정.
-기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가.
-학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14
+나예지 : updateMonster, keyPressed, display, keyUp <br>
+이소정 : reshape, resetGame, resultsDisplay, drawpacman <br>
+이승연 : drawFood, gameOver, init, drawLaberynth <br>
+박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen <br>
+소스 코드 분석. 각자 함수를 맡아서 코드 분석. <br>
+main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석하기로 결정. <br>
+기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가. <br>
+**학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14 </p>**
 
 ## ~ 2017. 05. 07
-개인별 분담 소스 코드 분석.
+개인별 분담 소스 코드 분석. </p>
 
 ## 2017. 05. 08
-Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대
+Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
 
 ## 2017. 05. 09
-회의 주제
-문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리.
-각자 기능 구현할 것 결정.
+**회의 주제**
+문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리. <br>
+각자 기능 구현할 것 결정. </p>
 
-회의 결정 사항
-일반적 Github 개요. (bootstrap 참고)
-해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제.
-기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. 
-헤더 관련 : OpenGL 함수들 관련은 main에 남겨둘 것. 중복 사용 헤더로 빼기.
-문서화 작업 관련 : 주석 오타 수정 및 삭제. 머리 주석 추가. 게임 조작법. 게임 설명. 환경 설정.
-README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어떻게 실행하는지, 코드를 어떻게 사용하는지, 프로젝트를 어떻게 기여할 수 있는지에 대한 사항 추가.
-학술정보원 7층 11번 스터디룸 11:52 ~ 13:15
+**회의 결정 사항**
+일반적 Github 개요. (bootstrap 참고) <br>
+해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제. <br>
+기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. <br>
+헤더 관련 : OpenGL 함수들 관련은 main에 남겨둘 것. 중복 사용 헤더로 빼기. <br>
+문서화 작업 관련 : 주석 오타 수정 및 삭제. 머리 주석 추가. 게임 조작법. 게임 설명. 환경 설정. <br>
+README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어떻게 실행하는지, 코드를 어떻게 사용하는지, 프로젝트를 어떻게 기여할 수 있는지에 대한 사항 추가. <br>
+**학술정보원 7층 11번 스터디룸 11:52 ~ 13:15 </p>**
 
 ## 2017. 05. 18
-팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성)
-Github 업데이트 사항
-헤더 나누기 (branch_seungyeon1)
-맵 3D 시점 추가 (branch_dayoung1, branch_sojeong1)
-→ https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18)
-README 추가 (add_README1_Yeji)
+팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) <br>
 
-프로젝트 기여 결정 사항
+# Github 업데이트 사항 <br>
+헤더 나누기 (branch_seungyeon1) <br>
+맵 3D 시점 추가 (branch_dayoung1, branch_sojeong1) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
+README 추가 (add_README1_Yeji) <br>
+
+# 프로젝트 기여 결정 사항
 * 바닥 만들기 (map클래스에 넣기)
 * 조명 넣기
 * 팩맨 & 몬스터 3D 구현
