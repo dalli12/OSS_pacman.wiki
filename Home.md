@@ -16,6 +16,8 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 ## Project
 * [Topic & Purpose](https://github.com/ekdud014/OSS_pacman/wiki/Topic-&-Purpose)
 * Simulation
+  - Execution screen
+  - [demo video]()
 * [User Guide](https://github.com/ekdud014/OSS_pacman/wiki/User-Guide)
   - How to execute
   - How to play
