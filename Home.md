@@ -10,8 +10,9 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
       <img src="https://cloud.githubusercontent.com/assets/13501499/8998704/250b1ff2-3731-11e5-84e5-c8e1967453cd.PNG" width=300 height=300></img>
       </p>
     Pacman is a game of eating all the food while running away from the ghost.
-* License
-  - Follows [GPL v3](https://github.com/ekdud014/OSS_pacman/blob/master/LICENSE.txt)
+
+## License
+* [GPL v3](https://github.com/ekdud014/OSS_pacman/blob/master/LICENSE.txt)
 
 ## Project
 * Simulation
