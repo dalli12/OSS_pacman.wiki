@@ -17,6 +17,9 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * [Topic & Purpose](https://github.com/ekdud014/OSS_pacman/wiki/Topic-&-Purpose)
 * Simulation
   - Execution screen
+   <p align="center">
+   <img src="http://postfiles11.naver.net/MjAxNzA2MDNfMjQ3/MDAxNDk2NDI3NTM4OTkw.lM-73dN0Pw75KvLH8PXZ-qaqyrv8f7SukDGlPFMhHsgg.cg3DU_tidmPRbBPzYx3OAvNmpp1pGA0AZsMM2B3cZ8Eg.GIF.ekdud014/execute_screen.gif?type=w2" width=550 height=500></img>
+   </p>
   - [Demo video](https://www.youtube.com/watch?v=BbxKEIPWkfY&feature=youtu.be)
 * [User Guide](https://github.com/ekdud014/OSS_pacman/wiki/User-Guide)
   - How to execute
