@@ -24,6 +24,9 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 ## Mics
 * [F.A.Q(Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q(Frequently-Asked-Questions))
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
+  - Project topic
+  - Project purpose
+  - Plan
 * [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes)
 
 
