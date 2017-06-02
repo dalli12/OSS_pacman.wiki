@@ -1,1 +1,1 @@
-t
+Follows [GPL v3](https://github.com/ekdud014/OSS_pacman/blob/master/LICENSE.txt)
