@@ -23,6 +23,20 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute)
 * [F.A.Q(Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q(Frequently-Asked-Questions))
 * Core Team
+  * Dayoung Park(team leader)  
+    * <ekdud014@naver.com>
+    * https://github.com/ekdud014
+  * Sojeong Lee
+    * <angel5164312@naver.com>
+    * https://github.com/SojeongLee
+  * Seungyeon Lee
+    * <yeondiary@gmail.com>
+    * https://github.com/Seungyeon-Lee
+  * Yeji Rha
+    * <qpab7722@gamil.com>
+    * https://github.com/qpab7722
+
+
 * [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes)
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
 
