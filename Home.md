@@ -19,6 +19,10 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
   - How to execute
   - How to play
 * [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute)
+  - Fork this project.
+  - Check our [Help wanted](https://github.com/ekdud014/OSS_pacman/projects/1)
+  - Create your branch name prefix_function&num_youname (refer [issue#30](https://github.com/ekdud014/OSS_pacman/issues/30))
+  - Pull requests us! 
 * Core Team
   * Dayoung Park(team leader)  
     * <ekdud014@naver.com>
