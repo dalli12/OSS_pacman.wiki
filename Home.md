@@ -5,11 +5,11 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * Simulation
 * License
 
-##User Guide
+## User Guide
 * How to execute
 * How to play
 
-##Mics
+## Mics
 * Contribute
 * F.A.Q(Frequently Asked Questions)
 * Core Team
