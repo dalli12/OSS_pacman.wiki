@@ -35,11 +35,8 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
   * Yeji Rha
     * <qpab7722@gamil.com>
     * https://github.com/qpab7722
-
-
-* [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes)
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
-
+* [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes)
 
 
 
