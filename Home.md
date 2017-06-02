@@ -14,6 +14,7 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * [GPL v3](https://github.com/ekdud014/OSS_pacman/blob/master/LICENSE.txt)
 
 ## Project
+* Topic & Purpose
 * Simulation
 * [User Guide](https://github.com/ekdud014/OSS_pacman/wiki/User-Guide)
   - How to execute
@@ -24,9 +25,6 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 
 ## Milestone
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
-  - Project topic
-  - Project purpose
-  - Plan
 * [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes)
 
 
