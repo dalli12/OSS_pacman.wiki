@@ -18,9 +18,9 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 * [User Guide](https://github.com/ekdud014/OSS_pacman/wiki/User-Guide)
   - How to execute
   - How to play
+* [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute)
 
 ## Mics
-* [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute)
 * [F.A.Q(Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q(Frequently-Asked-Questions))
 * Core Team
   * Dayoung Park(team leader)  
