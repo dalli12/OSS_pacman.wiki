@@ -204,6 +204,7 @@ Version 2.0 추가. <br>
 → https://github.com/ekdud014/OSS_pacman/pull/47 <p>
 주석 추가 및 코드 작성 통일 (Comment) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/55 <p>
+
 **학술정보원 7층 1번 스터디룸 14 : 00 ~ 17 : 55 <br>**
 **학술정보원 7층 12번 스터디룸 20 : 15 ~ 21 : 55 <p>**
 
