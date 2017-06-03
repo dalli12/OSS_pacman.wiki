@@ -10,7 +10,8 @@
 > 나예지 : updateMonster, keyPressed, display, keyUp <br>
 이소정 : reshape, resetGame, resultsDisplay, drawpacman <br>
 이승연 : drawFood, gameOver, init, drawLaberynth <br>
-박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen </p>
+박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen <br>
+
 소스 코드 분석. 각자 함수를 맡아서 코드 분석. <br>
 main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석하기로 결정. <br>
 기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가. <br>
@@ -23,11 +24,11 @@ main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석�
 Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
 
 ## 2017. 05. 09
-**회의 주제** <br>
+**회의 주제**<br>
 문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리. <br>
 각자 기능 구현할 것 결정. </p>
 
-## 회의 결정 사항** <br>
+**회의 결정 사항 **<br>
 일반적 Github 개요. (bootstrap 참고) <br>
 해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제. <br>
 기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. <br>
@@ -45,7 +46,7 @@ README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어�
 → https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
 README 추가 (add_README1_Yeji) </p>
 
-> 프로젝트 기여 결정 사항 <br>
+**프로젝트 기여 결정 사항** <br>
 * 바닥 만들기 (map클래스에 넣기) <br>
 * 조명 넣기 <br>
 * 팩맨 & 몬스터 3D 구현 <br>
@@ -54,10 +55,9 @@ README 추가 (add_README1_Yeji) </p>
 * 레벨 추가 (기존 레벨보다 쉬운 버전) </p>
 
 ## 2017. 05. 19
-> 팀 브랜치 규칙 <br>
-* 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
+**팀 브랜치 규칙 **<br>
+> * 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
 branch_name1, branch_name2, branch_name3 … <br>
-
 * 기능 추가 <br>
 ** 처음 만든 기능 (EX. sound) <br>
 new_sound1_name <br>
@@ -68,8 +68,8 @@ test_name1, test_name2, test_name3… <br>
 * 버그 수정 (EX. draw 관련 버그) <br>
 bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 
-> Github 업데이트 사항
-사운드 기능 추가 (new_sound1_seungyeon) <br>
+Github 업데이트 사항
+> 사운드 기능 추가 (new_sound1_seungyeon) <br>
 3D 바닥 추가 (new_floor1_dayoung) </p>
 
 ## 2017. 05. 20
@@ -77,63 +77,63 @@ bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 SDL 라이브러리 사용 논의. 사운드 재 시작 오류 발견 및 수정. <br>
 README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 환경 설명 추가. </p>
 
-> Github 업데이트 사항
-README 추가 (add_README2_dayoung) <br>
+Github 업데이트 사항
+> README 추가 (add_README2_dayoung) <br>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
 주석 수정 (add_comment1_seungyeon) <br>
 사운드 버그 수정 (add_sound2_seungyeon) <br>
 
 ## 2017. 05. 21
-> Github 업데이트 사항
-Issues 추가. Issues의 라벨 추가. Project 추가 <br>
+Github 업데이트 사항
+> Issues 추가. Issues의 라벨 추가. Project 추가 <br>
 Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 Restart 오류 문제 논의 및 수정 (bug_restart1_yeji) </p>
 
 ## 2017. 05. 22 (PACMAN DAY)
-# Github 업데이트 사항
-포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
+Github 업데이트 사항
+> 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
 대문자 및 소문자 구별 없이 이동 가능하도록 수정 및 종료 기능 추가 (add_keyfunc1_yeji) <br>
 시점 변환 문제 제기 </p>
 
-# 2017. 05. 24
-## Github 업데이트 사항
-팩맨 3D 시점 추가. (add_viewpoint3_dayoung) </p>
+## 2017. 05. 24
+Github 업데이트 사항
+> 팩맨 3D 시점 추가. (add_viewpoint3_dayoung) </p>
 
-# 2017. 05. 25
-## Github 업데이트 사항
-팩맨 레벨 추가. (add_map2_sojeong) </p>
+## 2017. 05. 25
+Github 업데이트 사항
+> 팩맨 레벨 추가. (add_map2_sojeong) </p>
 
 **앞으로 할 일.** <br>
 2D 화면 내의 고스트 되살리기 <br>
 3D 화면 카메라 회전 <br>
 3D 화면 위로 2D 맵 올리기 <br>
 
-# 2017. 05. 26
+## 2017. 05. 26
 Version 1.0.0 추가. <br>
 점수 표시 및 목숨 추가 (add_score1_yeji, add_life1_yeji) <br>
 Pacman 충돌 처리 (add_hitwall1_dayoung) <br>
 README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) </p>
 
-# 2017. 05. 28
+## 2017. 05. 28
 3D 화면 위로 2D 추가. (add_map3_seungyeon) </p>
 
-# 2017. 05. 29
+## 2017. 05. 29
 게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) </p>
 
-앞으로 할 일
+**앞으로 할 일** <br>
 게임 기회 3번 이후의 기능 논의 <br>
 조명 추가. README 추가 (사운드 출처). 주석 수정.</p>
 
-# 2017. 05. 30
+## 2017. 05. 30
 맵의 색상 변경 (add_color1_dayoung) <br>
 3D 화면의 팩맨 이동 방법 변경. (add_viewpoint4_sojeong) <br>
 3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung) </p>
 
-# 2017. 05. 31
+## 2017. 05. 31
 3D 화면 조명 추가. (add_color2_sojeong) <br>
 3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) </p>
 
-# 2017. 06. 01
+## 2017. 06. 01
 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
 Version 2.0 추가. </p>
  
