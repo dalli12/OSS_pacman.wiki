@@ -123,9 +123,9 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 > 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/25
 대문자 및 소문자 구별 없이 이동 가능하도록 수정 및 종료 기능 추가 (add_keyfunc1_yeji) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/28
-게임 재시작 오류 수정 (bug_restart1_yeji)
-→ https://github.com/ekdud014/OSS_pacman/pull/26
+→ https://github.com/ekdud014/OSS_pacman/pull/28 <br>
+게임 재시작 오류 수정 (bug_restart1_yeji) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/26 <br>
 시점 변환 문제 제기 <p>
 
 ## 2017. 05. 24
@@ -151,10 +151,12 @@ Pacman 충돌 처리 (add_hitwall1_dayoung) <br>
 README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) <p>
 
 ## 2017. 05. 28
-3D 화면 위로 2D 추가. (add_map3_seungyeon) <p>
+### Github 업데이트 사항
+> 3D 화면 위로 2D 추가. (add_map3_seungyeon) <p>
 
 ## 2017. 05. 29
-게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) <p>
+### Github 업데이트 사항
+> 게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) <p>
 
 **앞으로 할 일** <br>
 게임 기회 3번 이후의 기능 논의 <br>
