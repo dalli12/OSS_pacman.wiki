@@ -9,6 +9,9 @@ Github 업데이트 사항은 팀원들에 의해 작성된 Issues와 최종적�
 
 ***
 
+ <p align="center">
+  <img src="http://cfile228.uf.daum.net/image/250B8E4A59323A0227F1E8" width=300 height=300></img>
+
 ## DATES
 * [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-01)<br>
 * [2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-02)<br>
