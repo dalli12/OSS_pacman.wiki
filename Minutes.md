@@ -108,7 +108,7 @@ README 추가 (add_README2_dayoung) <br>
 
 ## 2017. 05. 21
 ### Github 업데이트 사항
-> Issues 추가. Issues의 라벨 추가. Project 추가 <br>
+> Issues 추가. Issues의 라벨 추가. Project 추가 <p>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/14 <p>
 주석 수정 (add_comment1_seungyeon) <br>
@@ -145,7 +145,7 @@ Version 1.0.0 추가. <br>
 점수 표시 및 목숨 추가 논의. <br>
 
 ### Github 업데이트 사항
-> 팩맨 레벨 추가. (add_map2_sojeong)
+> 팩맨 레벨 추가. (add_map2_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/34 <p>
 
 ## 2017. 05. 28
