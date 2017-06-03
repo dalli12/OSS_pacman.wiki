@@ -24,7 +24,7 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
   - How to play
 * [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute) 
 * [Core Team](https://github.com/ekdud014/OSS_pacman/wiki/Core-team)
-* [F.A.Q(Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q(Frequently-Asked-Questions))
+* [F.A.Q (Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q-(Frequently-Asked-Questions))
 
 ## Milestone
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
