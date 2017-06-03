@@ -1,10 +1,13 @@
+# DATES
+
+
 ## 2017. 05. 01.
 기반이 되는 프로젝트 최종 확정 https://github.com/patriciateroltolsa/Pacman <br>
 기존의 주제는 유지하되, 기반 프로젝트를 변경하여 확정함. <br>
 기반 프로젝트의 빌드 문제 (VS2010 버전에서 컴파일 오류) <br>
 프로젝트에 사용된 벡터 일괄 초기화 기능 (C++11 컴파일러 이상 가능일 때) <br>
 → C++ 컴파일러 이상의 IDE (Integrated Development Environment) 사용 <br>
-팀장 박다영 학생의 Issues 작성 ‘License 문의’ → GPL 3.0을 사용한다는 답변을 받음. </p>
+팀장 박다영 학생의 Issues 작성 ‘[License](https://github.com/patriciateroltolsa/Pacman/issues/2)’ → GPL 3.0을 사용한다는 답변을 받음. </p>
 
 ## 2017. 05. 02
 > 나예지 : updateMonster, keyPressed, display, keyUp <br>
@@ -24,7 +27,7 @@ main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석�
 Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
 
 ## 2017. 05. 09
-**회의 주제**<br>
+### 회의 주제<br>
 문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리. <br>
 각자 기능 구현할 것 결정. </p>
 
