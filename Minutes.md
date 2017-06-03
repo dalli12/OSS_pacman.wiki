@@ -30,12 +30,12 @@
 > 나예지 : updateMonster, keyPressed, display, keyUp <br>
 이소정 : reshape, resetGame, resultsDisplay, drawpacman <br>
 이승연 : drawFood, gameOver, init, drawLaberynth <br>
-박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen <br>
+박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen <p>
 
 소스 코드 분석. 각자 함수를 맡아서 코드 분석. <br>
 main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석하기로 결정. <br>
-기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가. <br>
-**학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14 </p>**
+기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가. <p>
+**학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14 <p>**
 
 ## ~ 2017. 05. 07
 개인별 분담 소스 코드 분석. </p>
