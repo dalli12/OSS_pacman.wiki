@@ -107,6 +107,10 @@ README 추가 (add_README2_dayoung) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/15 <p>
 
 ## 2017. 05. 21
+브랜치 규칙 변경 사항 <br>
+개인의 마스터 브랜치는 Git에서 작업할 수 있으므로 Github의 개인의 마스터 브랜치를 따로 사용하지 않기로 결정. <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/18 <p>
+
 ### Github 업데이트 사항
 > Issues 추가. Issues의 라벨 추가. Project 추가 <p>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
@@ -119,6 +123,9 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/23 <p>
 
 ## 2017. 05. 22 (PACMAN DAY)
+카테고리 브랜치 및 브랜치 작명 규칙 논의 <br>
+→ https://github.com/ekdud014/OSS_pacman/issues/30 <p>
+
 ### Github 업데이트 사항
 > 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/25 <p>
