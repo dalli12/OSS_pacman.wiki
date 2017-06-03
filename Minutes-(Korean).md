@@ -228,3 +228,4 @@ Github Wiki 추가 사항 논의. <p>
 **학술정보원 7층 12번 스터디룸 20 : 15 ~ 21 : 55 <p>**
 
 ## 2017. 06. 03
+Github Wiki의 Simulation과 Minutes 항목 추가.
