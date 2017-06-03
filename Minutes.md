@@ -141,7 +141,7 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 3D 화면 위로 2D 맵 올리기 <p>
 
 ## 2017. 05. 26
-Version 1.0.0 추가. <br>
+Version 1.0 추가. <br>
 점수 표시 및 목숨 추가 논의. <br>
 
 ### Github 업데이트 사항
