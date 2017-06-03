@@ -107,8 +107,9 @@ README 추가 (add_README2_dayoung) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/15 <p>
 
 ## 2017. 05. 21
-브랜치 규칙 변경 사항 <br>
-개인의 마스터 브랜치는 Git에서 작업할 수 있으므로 Github의 개인의 마스터 브랜치를 따로 사용하지 않기로 결정. <br>
+### 브랜치 규칙 변경 사항 <br>
+개인의 마스터 브랜치는 Git에서 작업할 수 있으므로 <br>
+Github의 개인의 마스터 브랜치를 따로 사용하지 않기로 결정. <br>
 → https://github.com/ekdud014/OSS_pacman/pull/18 <p>
 
 ### Github 업데이트 사항
