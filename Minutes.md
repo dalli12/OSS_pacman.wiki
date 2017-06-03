@@ -186,15 +186,15 @@ Version 2.0 추가. <br>
 3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung)  <br>
 → https://github.com/ekdud014/OSS_pacman/pull/42  <p>
 3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) <br>
-https://github.com/ekdud014/OSS_pacman/pull/45 <p>
+→ https://github.com/ekdud014/OSS_pacman/pull/45 <p>
 
 ## 2017. 06. 02
 ### Github 업데이트 사항
 > 3D 화면 조명 추가. (add_color2_sojeong) <br>
-https://github.com/ekdud014/OSS_pacman/pull/46 <p>
+→ https://github.com/ekdud014/OSS_pacman/pull/46 <p>
 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
-https://github.com/ekdud014/OSS_pacman/pull/47 <p>
+→ https://github.com/ekdud014/OSS_pacman/pull/47 <p>
 주석 추가 및 코드 작성 통일 (Comment) <br>
-https://github.com/ekdud014/OSS_pacman/pull/55 <p>
+→ https://github.com/ekdud014/OSS_pacman/pull/55 <p>
 
 ## 2017. 06. 03
