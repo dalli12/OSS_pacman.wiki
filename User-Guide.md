@@ -37,11 +37,11 @@ C:\Windows\SysWOW64
  2) How to set in Visual Studio
   - Add **C:\SDL\include** to the
 ~~~ 
-Project -> Properties -> VC++ directory -> Include Directory
+Project -> Properties -> VC++ Directory -> Include Directory
 ~~~
   - Add **C:\SDL\lib** to the
 ~~~ 
-Project -> Properties -> VC++ directory -> Library Directory
+Project -> Properties -> VC++ Directory -> Library Directory
 ~~~
   - Add **SDL.lib**, **SDL_mixer.lib**, and **SDLmain.lib** to the
 ~~~ 
