@@ -21,8 +21,8 @@
 ## 2017. 05. 01.
 기반이 되는 프로젝트 최종 확정 https://github.com/patriciateroltolsa/Pacman <br>
 기존의 주제는 유지하되, 기반 프로젝트를 변경하여 확정함. <br>
-기반 프로젝트의 빌드 문제 (VS2010 버전에서 컴파일 오류) <br>
-프로젝트에 사용된 벡터 일괄 초기화 기능 (C++11 컴파일러 이상 가능일 때) <br>
+기반 프로젝트의 빌드 문제 (Visual Studio 2010에서 컴파일 오류) <br>
+프로젝트에 사용된 벡터 일괄 초기화 기능 (C++11 컴파일러 이상일 때 가능) <br>
 → C++ 컴파일러 이상의 IDE (Integrated Development Environment) 사용 <br>
 팀장 박다영 학생의 Issues 작성 ‘[License](https://github.com/patriciateroltolsa/Pacman/issues/2)’ → GPL 3.0을 사용한다는 답변을 받음. </p>
 
@@ -41,7 +41,8 @@ main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석�
 개인별 분담 소스 코드 분석. </p>
 
 ## 2017. 05. 08
-Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
+Github 프로젝트 생성 (현재 TEST 페이지). 팀장 박다영 학생이 팀원 전원 초대 <br>
+https://github.com/ekdud014/OSS_4 </p>
 
 ## 2017. 05. 09
 ### 회의 주제<br>
@@ -49,7 +50,7 @@ Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
 각자 기능 구현할 것 결정. </p>
 
 ### 회의 결정 사항<br>
-일반적 Github 개요. (bootstrap 참고) <br>
+일반적 Github 개요. ([bootstrap](https://github.com/twbs/bootstrap) 참고) <br>
 해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제. <br>
 기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. <br>
 헤더 관련 : OpenGL 함수들 관련은 main에 남겨둘 것. 중복 사용 헤더로 빼기. <br>
@@ -58,13 +59,15 @@ README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어�
 **학술정보원 7층 11번 스터디룸 11:52 ~ 13:15 </p>**
 
 ## 2017. 05. 18
-팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) </p>
+팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) 
+https://github.com/ekdud014/OSS_pacman </p>
 
 ### Github 업데이트 사항 <br>
 > 헤더 나누기 (branch_seungyeon1) <br>
-맵 3D 시점 추가 (branch_dayoung1, branch_sojeong1) <br>
+맵 3D 화 (branch_dayoung1, branch_sojeong1) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
-README 추가 (add_README1_Yeji) </p>
+README 추가 (add_README1_Yeji) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/7 (2017. 05. 19) </p>
 
 ### 프로젝트 기여 결정 사항 <br>
 * 바닥 만들기 (map클래스에 넣기) <br>
@@ -90,7 +93,7 @@ bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 
 ### Github 업데이트 사항
 > 사운드 기능 추가 (new_sound1_seungyeon) <br>
-3D 바닥 추가 (new_floor1_dayoung) </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/8 (17. 05. 19) <br>
 
 ## 2017. 05. 20
 브랜치에 버전 추가 논의 <br>
@@ -98,15 +101,22 @@ SDL 라이브러리 사용 논의. 사운드 재 시작 오류 발견 및 수정
 README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 환경 설명 추가. </p>
 
 ### Github 업데이트 사항
-> README 추가 (add_README2_dayoung) <br>
-2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
-주석 수정 (add_comment1_seungyeon) <br>
-사운드 버그 수정 (add_sound2_seungyeon) <br>
+> 3D 바닥 추가 (new_floor1_dayoung) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/13
+README 추가 (add_README2_dayoung) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/15 </p>
 
 ## 2017. 05. 21
 Github 업데이트 사항
 > Issues 추가. Issues의 라벨 추가. Project 추가 <br>
+2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/14 <br>
+주석 수정 (add_comment1_seungyeon) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/17 <br>
+사운드 버그 수정 (add_sound2_seungyeon) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/22 <br>
 Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/23 <br>
 Restart 오류 문제 논의 및 수정 (bug_restart1_yeji) </p>
 
 ## 2017. 05. 22 (PACMAN DAY)
