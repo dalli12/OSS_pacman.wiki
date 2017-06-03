@@ -1,5 +1,22 @@
 # DATES
-
+[2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)
+[2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)
+[~2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#-2017-05-07)
+[2017.05.08](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-08)
+[2017.05.09](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-09)
+[2017.05.18](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-18)
+[2017.05.19](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-19)
+[2017.05.20](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-20)
+[2017.05.21](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-21)
+[2017.05.22](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-22)
+[2017.05.24](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-24)
+[2017.05.25](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-25)
+[2017.05.26](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-26)
+[2017.05.28](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-28)
+[2017.05.29](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-29)
+[2017.05.30](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-30)
+[2017.06.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-06-01)
+[2017.06.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-06-02)
 
 ## 2017. 05. 01.
 기반이 되는 프로젝트 최종 확정 https://github.com/patriciateroltolsa/Pacman <br>
@@ -31,7 +48,7 @@ Github 프로젝트 생성. 팀장 박다영 학생이 팀원 전원 초대 </p>
 문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리. <br>
 각자 기능 구현할 것 결정. </p>
 
-**회의 결정 사항 **<br>
+### 회의 결정 사항<br>
 일반적 Github 개요. (bootstrap 참고) <br>
 해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제. <br>
 기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. <br>
@@ -43,13 +60,13 @@ README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어�
 ## 2017. 05. 18
 팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) </p>
 
-**Github 업데이트 사항 <br>**
+### Github 업데이트 사항 <br>
 > 헤더 나누기 (branch_seungyeon1) <br>
 맵 3D 시점 추가 (branch_dayoung1, branch_sojeong1) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
 README 추가 (add_README1_Yeji) </p>
 
-**프로젝트 기여 결정 사항** <br>
+### 프로젝트 기여 결정 사항 <br>
 * 바닥 만들기 (map클래스에 넣기) <br>
 * 조명 넣기 <br>
 * 팩맨 & 몬스터 3D 구현 <br>
@@ -58,7 +75,7 @@ README 추가 (add_README1_Yeji) </p>
 * 레벨 추가 (기존 레벨보다 쉬운 버전) </p>
 
 ## 2017. 05. 19
-**팀 브랜치 규칙 **<br>
+### 팀 브랜치 규칙 <br>
 > * 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
 branch_name1, branch_name2, branch_name3 … <br>
 * 기능 추가 <br>
@@ -71,7 +88,7 @@ test_name1, test_name2, test_name3… <br>
 * 버그 수정 (EX. draw 관련 버그) <br>
 bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 
-Github 업데이트 사항
+### Github 업데이트 사항
 > 사운드 기능 추가 (new_sound1_seungyeon) <br>
 3D 바닥 추가 (new_floor1_dayoung) </p>
 
@@ -93,20 +110,20 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 Restart 오류 문제 논의 및 수정 (bug_restart1_yeji) </p>
 
 ## 2017. 05. 22 (PACMAN DAY)
-Github 업데이트 사항
+### Github 업데이트 사항
 > 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
 대문자 및 소문자 구별 없이 이동 가능하도록 수정 및 종료 기능 추가 (add_keyfunc1_yeji) <br>
 시점 변환 문제 제기 </p>
 
 ## 2017. 05. 24
-Github 업데이트 사항
+### Github 업데이트 사항
 > 팩맨 3D 시점 추가. (add_viewpoint3_dayoung) </p>
 
 ## 2017. 05. 25
-Github 업데이트 사항
+### Github 업데이트 사항
 > 팩맨 레벨 추가. (add_map2_sojeong) </p>
 
-**앞으로 할 일.** <br>
+### 앞으로 할 일 <br>
 2D 화면 내의 고스트 되살리기 <br>
 3D 화면 카메라 회전 <br>
 3D 화면 위로 2D 맵 올리기 <br>
@@ -139,4 +156,7 @@ README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) </p>
 ## 2017. 06. 01
 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
 Version 2.0 추가. </p>
- 
+
+## 2017. 06. 02
+
+## 2017. 06. 03
