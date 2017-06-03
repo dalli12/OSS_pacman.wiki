@@ -10,7 +10,7 @@ Github 업데이트 사항은 팀원들에 의해 작성된 Issues와 최종적�
 ***
 
  <p align="center">
-  <img src="http://cfile228.uf.daum.net/image/250B8E4A59323A0227F1E8"></img>
+  <img src="http://blogfiles.naver.net/MjAxNzA2MDNfMjI5/MDAxNDk2NDY0MTMyMDA5.kJC1N3uWhx9ggrVDPtmchfC9b9_MZXhHBOmSq_zZLZUg.y7Z3p0Ov69LigKG6gCZw6Zq3k4db_WeggqES2x9xTbIg.JPEG.cjswk970/schedule.PNG"></img>
 
 ## DATES
 * [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-01)<br>
