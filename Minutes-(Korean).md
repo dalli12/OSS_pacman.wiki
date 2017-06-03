@@ -197,6 +197,9 @@ Version 2.0 추가. <br>
 → https://github.com/ekdud014/OSS_pacman/pull/45 <p>
 
 ## 2017. 06. 02
+주석 추가 사항 및 코드 작성 시 줄바꿈 규칙 논의. <br>
+Github Wiki 추가 사항 논의. <p>
+
 ### Github 업데이트 사항
 > 3D 화면 조명 추가 (add_color2_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/46 <p>
