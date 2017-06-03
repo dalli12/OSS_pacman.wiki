@@ -75,6 +75,7 @@ https://github.com/ekdud014/OSS_pacman <p>
 → https://github.com/ekdud014/OSS_pacman/pull/1  <p>
 
 ### 프로젝트 기여 결정 사항
+* 문서화 작업 (README 작성) <br>
 * 바닥 만들기 (map클래스에 넣기) <br>
 * 조명 넣기 <br>
 * 팩맨 & 몬스터 3D 구현 <br>
