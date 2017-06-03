@@ -38,45 +38,45 @@ main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석�
 **학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14 <p>**
 
 ## ~ 2017. 05. 07
-개인별 분담 소스 코드 분석. </p>
+개인별 분담 소스 코드 분석. <p>
 
 ## 2017. 05. 08
 Github 프로젝트 생성 (현재 TEST 페이지). 팀장 박다영 학생이 팀원 전원 초대 <br>
-https://github.com/ekdud014/OSS_4 </p>
+https://github.com/ekdud014/OSS_4 <p>
 
 ## 2017. 05. 09
-### 회의 주제<br>
+### 회의 주제
 문서화 작업 / 코드 수정(주석, 변수명 등) 분야를 나누어 할 사항 정리. <br>
-각자 기능 구현할 것 결정. </p>
+각자 기능 구현할 것 결정. <p>
 
-### 회의 결정 사항<br>
+### 회의 결정 사항
 일반적 Github 개요. ([bootstrap](https://github.com/twbs/bootstrap) 참고) <br>
 해결할 문제 : 벽을 통과하는 문제, 통로를 지나는데 도트를 먹지 않는 문제. <br>
 기능 추가 및 변경 사항 : 1인칭 구현. Monster → Ghost, Food → dot로 이름 변경. 사운드 추가. <br>
 헤더 관련 : OpenGL 함수들 관련은 main에 남겨둘 것. 중복 사용 헤더로 빼기. <br>
 문서화 작업 관련 : 주석 오타 수정 및 삭제. 머리 주석 추가. 게임 조작법. 게임 설명. 환경 설정. <br>
-README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어떻게 실행하는지, 코드를 어떻게 사용하는지, 프로젝트를 어떻게 기여할 수 있는지에 대한 사항 추가. <br>
-**학술정보원 7층 11번 스터디룸 11:52 ~ 13:15 </p>**
+README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어떻게 실행하는지, 코드를 어떻게 사용하는지, 프로젝트를 어떻게 기여할 수 있는지에 대한 사항 추가. <p>
+**학술정보원 7층 11번 스터디룸 11:52 ~ 13:15 <p>**
 
 ## 2017. 05. 18
 팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) 
-https://github.com/ekdud014/OSS_pacman </p>
+https://github.com/ekdud014/OSS_pacman <p>
 
-### Github 업데이트 사항 <br>
+### Github 업데이트 사항
 > 헤더 나누기 (branch_seungyeon1) <br>
 맵 3D 화 (branch_dayoung1, branch_sojeong1) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/1  <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/1  <p>
 
-### 프로젝트 기여 결정 사항 <br>
+### 프로젝트 기여 결정 사항
 * 바닥 만들기 (map클래스에 넣기) <br>
 * 조명 넣기 <br>
 * 팩맨 & 몬스터 3D 구현 <br>
 * 점수 보여주도록 넣기 <br>
 * 배경음악 / 효과음 추가 <br>
-* 레벨 추가 (기존 레벨보다 쉬운 버전) </p>
+* 레벨 추가 (기존 레벨보다 쉬운 버전) <p>
 
 ## 2017. 05. 19
-### 팀 브랜치 규칙 <br>
+### 팀 브랜치 규칙
 * 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
 branch_name1, branch_name2, branch_name3 … <br>
 * 기능 추가 <br>
@@ -87,27 +87,27 @@ branch_name1, branch_name2, branch_name3 … <br>
 * 개인의 마스터 브랜치에 합치기 전에 테스트 <br>
 test_name1, test_name2, test_name3… <br>
 * 버그 수정 (EX. draw 관련 버그) <br>
-bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
+bug_draw_name1, bug_draw_name2, bug_draw_name3… <p>
 
 ### Github 업데이트 사항
 > README 추가 (add_README1_Yeji) <br>
-https://github.com/ekdud014/OSS_pacman/pull/7 (2017. 05. 19) </p>
+https://github.com/ekdud014/OSS_pacman/pull/7 </p>
 사운드 기능 추가 (new_sound1_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/8 (17. 05. 19) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/8 <p>
 
 ## 2017. 05. 20
 브랜치에 버전 추가 논의 <br>
 SDL 라이브러리 사용 논의. 사운드 재 시작 오류 발견 및 수정. <br>
-README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 환경 설명 추가. </p>
+README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 환경 설명 추가. <p>
 
 ### Github 업데이트 사항
 > 3D 바닥 추가 (new_floor1_dayoung) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/13
 README 추가 (add_README2_dayoung) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/15 </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/15 <p>
 
 ## 2017. 05. 21
-Github 업데이트 사항
+### Github 업데이트 사항
 > Issues 추가. Issues의 라벨 추가. Project 추가 <br>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/14 <br>
@@ -116,7 +116,7 @@ Github 업데이트 사항
 사운드 버그 수정 (add_sound2_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/22 <br>
 Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/23 </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/23 <p>
 
 ## 2017. 05. 22 (PACMAN DAY)
 ### Github 업데이트 사항
@@ -126,56 +126,56 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/28
 게임 재시작 오류 수정 (bug_restart1_yeji)
 → https://github.com/ekdud014/OSS_pacman/pull/26
-시점 변환 문제 제기 </p>
+시점 변환 문제 제기 <p>
 
 ## 2017. 05. 24
 ### Github 업데이트 사항
-> 팩맨 3D 시점 추가. (add_viewpoint3_dayoung) </p>
-→ https://github.com/ekdud014/OSS_pacman/pull/31
+> 팩맨 3D 시점 추가. (add_viewpoint3_dayoung) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/31 <p>
 
 ## 2017. 05. 25
 ### Github 업데이트 사항
-> 팩맨 레벨 추가. (add_map2_sojeong) </p>
+> 팩맨 레벨 추가. (add_map2_sojeong) <p>
 
 ### 앞으로 할 일 <br>
 2D 화면 내의 고스트 되살리기 <br>
 3D 화면 카메라 회전 <br>
-3D 화면 위로 2D 맵 올리기 <br>
+3D 화면 위로 2D 맵 올리기 <p>
 
 ## 2017. 05. 26
 Version 1.0.0 추가. <br>
 
 ### Github 업데이트 사항
-점수 표시 및 목숨 추가 (add_score1_yeji, add_life1_yeji) <br>
+> 점수 표시 및 목숨 추가 (add_score1_yeji, add_life1_yeji) <br>
 Pacman 충돌 처리 (add_hitwall1_dayoung) <br>
-README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) </p>
+README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) <p>
 
 ## 2017. 05. 28
-3D 화면 위로 2D 추가. (add_map3_seungyeon) </p>
+3D 화면 위로 2D 추가. (add_map3_seungyeon) <p>
 
 ## 2017. 05. 29
-게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) </p>
+게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) <p>
 
 **앞으로 할 일** <br>
 게임 기회 3번 이후의 기능 논의 <br>
-조명 추가. README 추가 (사운드 출처). 주석 수정.</p>
+조명 추가. README 추가 (사운드 출처). 주석 수정.<p>
 
 ## 2017. 05. 30
 ### Github 업데이트 사항
-맵의 색상 변경 (add_color1_dayoung) <br>
+> 맵의 색상 변경 (add_color1_dayoung) <br>
 3D 화면의 팩맨 이동 방법 변경. (add_viewpoint4_sojeong) <br>
-3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung) </p>
+3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung) <p>
 
 ## 2017. 05. 31
 ### Github 업데이트 사항
-3D 화면 조명 추가. (add_color2_sojeong) <br>
-3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) </p>
+> 3D 화면 조명 추가. (add_color2_sojeong) <br>
+3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) <p>
 
 ## 2017. 06. 01
 Version 2.0 추가. <br>
 
 ### Github 업데이트 사항
-3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
+> 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
 
 
 ## 2017. 06. 02
