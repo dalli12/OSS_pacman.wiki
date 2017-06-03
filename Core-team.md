@@ -1,6 +1,6 @@
 Connect us here
 
-**Dayoung Park(team leader)**  
+**Dayoung Park (Team leader)**  
 
 * <ekdud014@naver.com>
 * https://github.com/ekdud014
