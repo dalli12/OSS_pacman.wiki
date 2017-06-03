@@ -1,22 +1,22 @@
 # DATES
-* [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
-* [2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
+* [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-01)<br>
+* [2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-02)<br>
 * [2017.05.02 ~ 2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-02--2017-05-07)<br>
-* [2017.05.08](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-08)<br>
-* [2017.05.09](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-09)<br>
-* [2017.05.18](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-18)<br>
-* [2017.05.19](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-19)<br>
+* [2017.05.08](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-08)<br>
+* [2017.05.09](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-09)<br>
+* [2017.05.18](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-18)<br>
+* [2017.05.19](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-19)<br>
 * [2017.05.20](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-20)<br>
-* [2017.05.21](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-21)<br>
-* [2017.05.22](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-22)<br>
-* [2017.05.24](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-24)<br>
-* [2017.05.25](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-25)<br>
-* [2017.05.26](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-26)<br>
-* [2017.05.28](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-28)<br>
-* [2017.05.29](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-29)<br>
-* [2017.05.30](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-30)<br>
-* [2017.06.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-06-01)<br>
-* [2017.06.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-06-02)<br>
+* [2017.05.21](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-21)<br>
+* [2017.05.22](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-22)<br>
+* [2017.05.24](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-24)<br>
+* [2017.05.25](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-25)<br>
+* [2017.05.26](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-26)<br>
+* [2017.05.28](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-28)<br>
+* [2017.05.29](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-29)<br>
+* [2017.05.30](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-30)<br>
+* [2017.06.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-01)<br>
+* [2017.06.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-02)<br>
 
 ## 2017. 05. 01.
 기반이 되는 프로젝트 최종 확정 https://github.com/patriciateroltolsa/Pacman <br>
