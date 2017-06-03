@@ -49,7 +49,7 @@ Project -> Properties -> Linker -> Input -> Additional Dependencies
 ~~~
 #### MAC OS - [Xcode](https://developer.apple.com/xcode/)
 ---
-  - Need to add OpenGL.framework, GLUT.framework, SDL_mixer and SDL in Link Binary With Libraries of Build Phases.(you should download SDL_mixer, SDL. Others are supported.)
+  - Need to add OpenGL.framework, GLUT.framework, SDL_mixer and SDL in Link Binary With Libraries of Build Phases.(You should download SDL_mixer & SDL. Others are supported.)
   - Delete the code below in main.cpp(Window.h is not available on mac)
 ~~~    
 #include <Windows.h>
