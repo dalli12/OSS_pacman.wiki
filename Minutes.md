@@ -1,7 +1,7 @@
 # DATES
 * [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
 * [2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
-* [~2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#-2017-05-07)<br>
+* [2017.05.02 ~ 2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#-2017-05-07)<br>
 * [2017.05.08](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-08)<br>
 * [2017.05.09](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-09)<br>
 * [2017.05.18](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-18)<br>
@@ -37,7 +37,7 @@ main 함수 공통 분석 / 변수와 헤더는 각자 필요한 경우 분석�
 기능 추가할 사항 논의 : 고스트의 속도 문제, 고스트의 알고리즘 문제, 사운드 추가, 벽 충돌 처리 기능, 게임 종료 문제, 게임 레벨 추가. <p>
 **학술정보원 7층 7번 스터디룸 16 : 25 ~ 18 : 14 <p>**
 
-## ~ 2017. 05. 07
+## 2017. 05. 02 ~ 2017. 05. 07
 개인별 분담 소스 코드 분석. <p>
 
 ## 2017. 05. 08
