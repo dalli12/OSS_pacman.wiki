@@ -1,7 +1,7 @@
 # DATES
 * [2017.05.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
 * [2017.05.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-01)<br>
-* [2017.05.02 ~ 2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#-2017-05-07)<br>
+* [2017.05.02 ~ 2017.05.07](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#-2017-05-02--2017-05-07)<br>
 * [2017.05.08](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-08)<br>
 * [2017.05.09](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-09)<br>
 * [2017.05.18](https://github.com/ekdud014/OSS_pacman/wiki/Minutes#2017-05-18)<br>
