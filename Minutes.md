@@ -97,7 +97,7 @@ bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 SDL 라이브러리 사용 논의. 사운드 재 시작 오류 발견 및 수정. <br>
 README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 환경 설명 추가. </p>
 
-Github 업데이트 사항
+### Github 업데이트 사항
 > README 추가 (add_README2_dayoung) <br>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
 주석 수정 (add_comment1_seungyeon) <br>
