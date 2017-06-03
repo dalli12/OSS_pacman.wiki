@@ -1,4 +1,4 @@
-Connect us here
+Contact us here.
 
 **Dayoung Park (Team leader)**  
 
