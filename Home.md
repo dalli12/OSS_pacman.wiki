@@ -28,7 +28,7 @@ The aim of Oss_pacman is existing Pacman game implementation and upgrade to 3D.
 
 ## Milestone
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
-* [Minutes](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(%ED%95%9C%EA%B5%AD%EC%96%B4))
+* [Minutes (Korean)](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean))
 
 
 
