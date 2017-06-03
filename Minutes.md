@@ -7,7 +7,7 @@
 팀장 박다영 학생의 Issues 작성 ‘License 문의’ → GPL 3.0을 사용한다는 답변을 받음. </p>
 
 ## 2017. 05. 02
-나예지 : updateMonster, keyPressed, display, keyUp <br>
+> 나예지 : updateMonster, keyPressed, display, keyUp <br>
 이소정 : reshape, resetGame, resultsDisplay, drawpacman <br>
 이승연 : drawFood, gameOver, init, drawLaberynth <br>
 박다영 : keyOperations, foodEaten, drawMonster, welcomeScreen <br>
