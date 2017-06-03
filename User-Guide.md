@@ -10,40 +10,40 @@ git clone https://github.com/ekdud014/OSS_pacman.git
 #### Windows - [Visual Studio 2017](https://www.visualstudio.com/ko-kr/productinfo/vs2017-system-requirements-vs)
 ---
   1) How to set in Windows (C:)  
-   - Save the Glut32.dll file to the 
+   - Save the **Glut32.dll** file to the 
 ~~~
 C:\Windows\System32 
 ~~~
-   - If you have the C:\Windows\SysWOW64 file, save the Glut32.dll file to the 
+   - If you have the C:\Windows\SysWOW64 file, save the **Glut32.dll** file to the 
 ~~~
 C:\Windows\SysWOW64
 ~~~
-  - Save the Glut.h file to the 
+  - Save the **Glut.h** file to the 
 ~~~
 C:\Program Files\Microsoft Visual Studio\2017\VC\include
 ~~~
-  - Save the Glut32.lib file to the 
+  - Save the **Glut32.lib** file to the 
 ~~~
 C:\Program Files\Microsoft Visual Studio\2017\VC\lib
 ~~~
-  - Save the SDL_mixer.dll and SDL.dll files to the 
+  - Save the **SDL_mixer.dll** and **SDL.dll** files to the 
 ~~~
 C:\Windows\System32
 ~~~
-  - If you have the C:\Windows\SysWOW64 file, save the SDL_mixer.dll file and the SDL.dll file to the 
+  - If you have the C:\Windows\SysWOW64 file, save the **SDL_mixer.dll** file and the **SDL.dll** file to the 
 ~~~
 C:\Windows\SysWOW64
 ~~~
  2) How to set in Visual Studio
-  - Add C:\SDL\include to the
+  - Add **C:\SDL\include** to the
 ~~~ 
-Project -> Properties -> VC ++ directory -> include directory
+Project -> Properties -> VC++ directory -> include directory
 ~~~
-  - Add C:\SDL\lib to the
+  - Add **C:\SDL\lib** to the
 ~~~ 
-Project -> Properties -> VC ++ directory -> library directory
+Project -> Properties -> VC++ directory -> library directory
 ~~~
-  - Add SDL.lib, SDL_mixer.lib, SDLmain.lib to the
+  - Add **SDL.lib**, **SDL_mixer.lib**, and **SDLmain.lib** to the
 ~~~ 
 Project -> Properties -> Linker -> Input -> additional dependencies
 ~~~
