@@ -37,15 +37,15 @@ C:\Windows\SysWOW64
  2) How to set in Visual Studio
   - Add **C:\SDL\include** to the
 ~~~ 
-Project -> Properties -> VC++ directory -> include directory
+Project -> Properties -> VC++ directory -> Include Directory
 ~~~
   - Add **C:\SDL\lib** to the
 ~~~ 
-Project -> Properties -> VC++ directory -> library directory
+Project -> Properties -> VC++ directory -> Library Directory
 ~~~
   - Add **SDL.lib**, **SDL_mixer.lib**, and **SDLmain.lib** to the
 ~~~ 
-Project -> Properties -> Linker -> Input -> additional dependencies
+Project -> Properties -> Linker -> Input -> Additional Dependencies
 ~~~
 #### MAC OS - [Xcode](https://developer.apple.com/xcode/)
 ---
