@@ -39,8 +39,8 @@ README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어�
 ## 2017. 05. 18
 팀 저장소 재 생성 (기존 프로젝트에서 Fork한 형태로 수정하여 재 생성) </p>
 
-> Github 업데이트 사항 <br>
-헤더 나누기 (branch_seungyeon1) <br>
+**Github 업데이트 사항 <br>**
+> 헤더 나누기 (branch_seungyeon1) <br>
 맵 3D 시점 추가 (branch_dayoung1, branch_sojeong1) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
 README 추가 (add_README1_Yeji) </p>
