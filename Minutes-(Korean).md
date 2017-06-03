@@ -32,6 +32,8 @@ Github 업데이트 사항은 팀원들에 의해 작성된 Issues와 최종적�
 * [2017.05.30](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-05-30)<br>
 * [2017.06.01](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-01)<br>
 * [2017.06.02](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-02)<br>
+* [2017.06.03](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-03)<br>
+* [2017.06.04](https://github.com/ekdud014/OSS_pacman/wiki/Minutes-(Korean)#2017-06-04)<br>
 
 ## 2017. 05. 01.
 기반이 되는 프로젝트 최종 확정 https://github.com/patriciateroltolsa/Pacman <br>
@@ -228,4 +230,7 @@ Github Wiki 추가 사항 논의. <p>
 **학술정보원 7층 12번 스터디룸 20 : 15 ~ 21 : 55 <p>**
 
 ## 2017. 06. 03
-Github Wiki의 Simulation과 Minutes 항목 추가.
+Github Wiki의 Simulation과 Minutes 항목 추가. <p>
+
+## 2017. 06. 04
+프로젝트 최종
