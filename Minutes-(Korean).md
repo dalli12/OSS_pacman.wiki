@@ -7,9 +7,9 @@
 그 외에도 카카오톡을 통해 의견을 물으며 결정된 사항도 포함되어 있습니다. <p>
 Github 업데이트 사항은 팀원들에 의해 작성된 Issues와 최종적으로 master에 Merge된 Pull requests를 기반으로 작성하였습니다. <p> 
 
-<a href="https://drive.google.com/file/d/0B5p9GJnYqiPWWXN1cWRzN29hQ3M/view?usp=sharing">
+<a href="https://cloud.githubusercontent.com/assets/26589915/26750616/6b8606b0-4862-11e7-981b-a0d7fc26cb27.PNG">
  <p align="center">
-  <img src="https://drive.google.com/file/d/0B5p9GJnYqiPWWXN1cWRzN29hQ3M/view?usp=sharing"></img> </a>
+  <img src="https://cloud.githubusercontent.com/assets/26589915/26750616/6b8606b0-4862-11e7-981b-a0d7fc26cb27.PNG"></img> </a>
 
 ***
 
