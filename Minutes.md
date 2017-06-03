@@ -65,9 +65,7 @@ https://github.com/ekdud014/OSS_pacman </p>
 ### Github 업데이트 사항 <br>
 > 헤더 나누기 (branch_seungyeon1) <br>
 맵 3D 화 (branch_dayoung1, branch_sojeong1) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/1  (2017. 05. 18) <br>
-README 추가 (add_README1_Yeji) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/7 (2017. 05. 19) </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/1  <br>
 
 ### 프로젝트 기여 결정 사항 <br>
 * 바닥 만들기 (map클래스에 넣기) <br>
@@ -92,7 +90,9 @@ test_name1, test_name2, test_name3… <br>
 bug_draw_name1, bug_draw_name2, bug_draw_name3… <br>
 
 ### Github 업데이트 사항
-> 사운드 기능 추가 (new_sound1_seungyeon) <br>
+> README 추가 (add_README1_Yeji) <br>
+https://github.com/ekdud014/OSS_pacman/pull/7 (2017. 05. 19) </p>
+사운드 기능 추가 (new_sound1_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/8 (17. 05. 19) <br>
 
 ## 2017. 05. 20
@@ -116,18 +116,22 @@ Github 업데이트 사항
 사운드 버그 수정 (add_sound2_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/22 <br>
 Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/23 <br>
-Restart 오류 문제 논의 및 수정 (bug_restart1_yeji) </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/23 </p>
 
 ## 2017. 05. 22 (PACMAN DAY)
 ### Github 업데이트 사항
 > 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/25
 대문자 및 소문자 구별 없이 이동 가능하도록 수정 및 종료 기능 추가 (add_keyfunc1_yeji) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/28
+게임 재시작 오류 수정 (bug_restart1_yeji)
+→ https://github.com/ekdud014/OSS_pacman/pull/26
 시점 변환 문제 제기 </p>
 
 ## 2017. 05. 24
 ### Github 업데이트 사항
 > 팩맨 3D 시점 추가. (add_viewpoint3_dayoung) </p>
+→ https://github.com/ekdud014/OSS_pacman/pull/31
 
 ## 2017. 05. 25
 ### Github 업데이트 사항
@@ -140,6 +144,8 @@ Restart 오류 문제 논의 및 수정 (bug_restart1_yeji) </p>
 
 ## 2017. 05. 26
 Version 1.0.0 추가. <br>
+
+### Github 업데이트 사항
 점수 표시 및 목숨 추가 (add_score1_yeji, add_life1_yeji) <br>
 Pacman 충돌 처리 (add_hitwall1_dayoung) <br>
 README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) </p>
@@ -155,17 +161,22 @@ README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) </p>
 조명 추가. README 추가 (사운드 출처). 주석 수정.</p>
 
 ## 2017. 05. 30
+### Github 업데이트 사항
 맵의 색상 변경 (add_color1_dayoung) <br>
 3D 화면의 팩맨 이동 방법 변경. (add_viewpoint4_sojeong) <br>
 3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung) </p>
 
 ## 2017. 05. 31
+### Github 업데이트 사항
 3D 화면 조명 추가. (add_color2_sojeong) <br>
 3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) </p>
 
 ## 2017. 06. 01
+Version 2.0 추가. <br>
+
+### Github 업데이트 사항
 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
-Version 2.0 추가. </p>
+
 
 ## 2017. 06. 02
 
