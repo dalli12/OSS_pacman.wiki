@@ -76,13 +76,13 @@ README 추가 (add_README1_Yeji) </p>
 
 ## 2017. 05. 19
 ### 팀 브랜치 규칙 <br>
-> * 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
+* 개인의 마스터 브랜치 (merge되기 전까지 수정할 것) <br>
 branch_name1, branch_name2, branch_name3 … <br>
 * 기능 추가 <br>
-** 처음 만든 기능 (EX. sound) <br>
-new_sound1_name <br>
-** 기능에 추가되는 경우 <br>
-add_sound2_name, add_sound3_name… <br>
+    * 처음 만든 기능 (EX. sound) <br>
+    new_sound1_name <br>
+    * 기능에 추가되는 경우 <br>
+    add_sound2_name, add_sound3_name… <br>
 * 개인의 마스터 브랜치에 합치기 전에 테스트 <br>
 test_name1, test_name2, test_name3… <br>
 * 버그 수정 (EX. draw 관련 버그) <br>
