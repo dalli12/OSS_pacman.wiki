@@ -152,9 +152,9 @@ Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/31 <p>
 
 ### 앞으로 할 일 <br>
-2D 화면 내의 고스트 되살리기 <br>
-3D 화면 카메라 회전 <br>
-3D 화면 위로 2D 맵 올리기 <p>
+* 2D 화면 내의 고스트 되살리기 <br>
+* 3D 화면 카메라 회전 <br>
+* 3D 화면 위로 2D 맵 올리기 <p>
 
 ## 2017. 05. 26
 Version 1.0 추가. <br>
