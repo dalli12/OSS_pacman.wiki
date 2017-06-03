@@ -63,7 +63,7 @@ README 관련 : SW를 어떻게 설치하는지, 자동화된 테스트를 어�
 https://github.com/ekdud014/OSS_pacman <p>
 
 ### Github 업데이트 사항
-> 헤더 나누기 (branch_seungyeon1) <br>
+> 헤더 나누기 (branch_seungyeon1) <p>
 맵 3D 화 (branch_dayoung1, branch_sojeong1) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/1  <p>
 
@@ -91,7 +91,7 @@ bug_draw_name1, bug_draw_name2, bug_draw_name3… <p>
 
 ### Github 업데이트 사항
 > README 추가 (add_README1_Yeji) <br>
-https://github.com/ekdud014/OSS_pacman/pull/7 </p>
+https://github.com/ekdud014/OSS_pacman/pull/7 <p>
 사운드 기능 추가 (new_sound1_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/8 <p>
 
@@ -102,7 +102,7 @@ README 수정 사항 논의 : 라이브러리 추가(OpenGL & SDL) 및 실행 �
 
 ### Github 업데이트 사항
 > 3D 바닥 추가 (new_floor1_dayoung) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/13
+→ https://github.com/ekdud014/OSS_pacman/pull/13 <p>
 README 추가 (add_README2_dayoung) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/15 <p>
 
@@ -110,20 +110,20 @@ README 추가 (add_README2_dayoung) <br>
 ### Github 업데이트 사항
 > Issues 추가. Issues의 라벨 추가. Project 추가 <br>
 2D 및 3D 화면 분할 (new_screen2_sojeong) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/14 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/14 <p>
 주석 수정 (add_comment1_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/17 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/17 <p>
 사운드 버그 수정 (add_sound2_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/22 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/22 <p>
 Pacman 입 움직이기 기능 추가 (new_pacman_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/23 <p>
 
 ## 2017. 05. 22 (PACMAN DAY)
 ### Github 업데이트 사항
 > 포인트 누적 오류 수정 (bug_point1_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/25
+→ https://github.com/ekdud014/OSS_pacman/pull/25 <p>
 대문자 및 소문자 구별 없이 이동 가능하도록 수정 및 종료 기능 추가 (add_keyfunc1_yeji) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/28 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/28 <p>
 게임 재시작 오류 수정 (bug_restart1_yeji) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/26 <p>
 
@@ -151,7 +151,7 @@ Version 1.0.0 추가. <br>
 ## 2017. 05. 28
 ### Github 업데이트 사항
 > Pacman 충돌 처리 (add_hitwall1_dayoung) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/35 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/35 <p>
 
 ## 2017. 05. 29
 게임 승리 및 레벨 업 사운드 추가 논의. <br>
@@ -163,18 +163,18 @@ Version 1.0.0 추가. <br>
 ## 2017. 05. 30
 ### Github 업데이트 사항
 > 점수 표시 및 목숨 추가 (add_life1_yeji) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/37 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/37 <p>
 3D 화면 위로 2D 화면 (맵) 이동 (add_map3_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/39 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/39 <p>
 README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/38 <p>
 
 ## 2017. 05. 31
 ### Github 업데이트 사항
 > 게임 승리 및 레벨 업 사운드 추가 (add_sound3_seungyeon) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/40 <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/40 <p>
 3D 화면의 팩맨 이동 방법 변경. (add_viewpoint4_sojeong) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/41  <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/41  <p>
 
 
 ## 2017. 06. 01
@@ -182,18 +182,18 @@ Version 2.0 추가. <br>
 
 ### Github 업데이트 사항
 > 맵의 색상 변경 (add_color1_dayoung) <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/44  <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/44  <p>
 3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경. (add_viewpoint5_dayoung)  <br>
-→ https://github.com/ekdud014/OSS_pacman/pull/42  <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/42  <p>
 3D 화면 내의 2D 화면 보더 길이 수정. (add_map4_seungyeon) <br>
 https://github.com/ekdud014/OSS_pacman/pull/45 <p>
 
 ## 2017. 06. 02
 ### Github 업데이트 사항
 > 3D 화면 조명 추가. (add_color2_sojeong) <br>
-https://github.com/ekdud014/OSS_pacman/pull/46 <br>
+https://github.com/ekdud014/OSS_pacman/pull/46 <p>
 3D 화면 조명 추가에 따른 시점 변경. (add_color3_seungyeon) <br>
-https://github.com/ekdud014/OSS_pacman/pull/47 <br>
+https://github.com/ekdud014/OSS_pacman/pull/47 <p>
 주석 추가 및 코드 작성 통일 (Comment) <br>
 https://github.com/ekdud014/OSS_pacman/pull/55 <p>
 
