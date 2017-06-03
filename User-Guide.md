@@ -34,11 +34,19 @@ C:\Windows\System32
 ~~~
 C:\Windows\SysWOW64
 ~~~
- 2)
-
-
-
-
+ 2) How to set in Visual Studio
+  - Add C:\SDL\include to the
+~~~ 
+Project -> Properties -> VC ++ directory -> include directory
+~~~
+  - Add C:\SDL\lib to the
+~~~ 
+Project -> Properties -> VC ++ directory -> library directory
+~~~
+  - Add SDL.lib, SDL_mixer.lib, SDLmain.lib to the
+~~~ 
+Project -> Properties -> Linker -> Input -> additional dependencies
+~~~
 #### MAC OS - [Xcode](https://developer.apple.com/xcode/)
 ---
   - Need to add OpenGL.framework, GLUT.framework, SDL_mixer and SDL in Link Binary With Libraries of Build Phases.
