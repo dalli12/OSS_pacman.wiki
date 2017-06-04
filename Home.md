@@ -25,7 +25,6 @@ https://ekdud014.github.io/OSS_pacman/
   - How to play
 * [Contribute](https://github.com/ekdud014/OSS_pacman/wiki/Contribute) 
 * [Core Team](https://github.com/ekdud014/OSS_pacman/wiki/Core-team)
-* [F.A.Q (Frequently Asked Questions)](https://github.com/ekdud014/OSS_pacman/wiki/F.A.Q-(Frequently-Asked-Questions))
 
 ## Milestone
 * [Planner](https://github.com/ekdud014/OSS_pacman/wiki/Planner)
