@@ -231,5 +231,17 @@ Github Wiki 추가 사항 논의. <p>
 ## 2017. 06. 03
 Github Wiki의 Simulation과 Minutes 항목 추가. <p>
 
+### Github 업데이트 사항
+> README 업데이트 (add_README4_dayoung) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/58 <p>
+
 ## 2017. 06. 04
-프로젝트 최종
+프로젝트 최종 제출.
+
+### Github 업데이트 사항
+> README 업데이트 (출처추가, README) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/65 <p>
+버그 수정 (Bug) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/59 <p>
+프로젝트 홈페이지 추가 (add_page1_dayoung) <br>
+→ https://github.com/ekdud014/OSS_pacman/pull/62 <p>
