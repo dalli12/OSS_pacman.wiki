@@ -1,5 +1,6 @@
-Welcome to the OSS_pacman.
-The aim of OSS_pacman is existing Pacman game implementation and upgrade to 3D.
+Welcome to the OSS_pacman. <br>
+The aim of OSS_pacman is existing Pacman game implementation and upgrade to 3D. <br>
+https://ekdud014.github.io/OSS_pacman/
 
 ## Original
 * https://github.com/patriciateroltolsa/Pacman
