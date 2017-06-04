@@ -206,28 +206,24 @@ README (게임 방법 및 실행 환경 설명) 추가 (add_README3_yeji) <br>
 Version 2.0 추가. <br>
 
 ### Github 업데이트 사항
-~~~
-맵의 색상 변경 (add_color1_dayoung) <br>
+> 맵의 색상 변경 (add_color1_dayoung) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/44  <p>
 3D 화면의 팩맨 이동 방법 변경에 따른 카메라 시점 변경 (add_viewpoint5_dayoung)  <br>
 → https://github.com/ekdud014/OSS_pacman/pull/42  <p>
 3D 화면 내의 2D 화면 보더 길이 수정 (add_map4_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/45 <p>
-~~~
 
 ## 2017. 06. 02
 주석 추가 사항 및 코드 작성 시 줄바꿈 규칙 논의. <br>
 Github Wiki 추가 사항 논의. <p>
 
 ### Github 업데이트 사항
-~~~
-3D 화면 조명 추가 (add_color2_sojeong) <br>
+> 3D 화면 조명 추가 (add_color2_sojeong) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/46 <p>
 3D 화면 조명 추가 보완 (add_color3_seungyeon) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/47 <p>
 주석 추가 및 코드 작성 통일 (Comment) <br>
 → https://github.com/ekdud014/OSS_pacman/pull/55 <p>
-~~~
 
 **학술정보원 7층 1번 스터디룸 14 : 00 ~ 17 : 55 <br>**
 **학술정보원 7층 12번 스터디룸 20 : 15 ~ 21 : 55 <p>**
