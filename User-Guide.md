@@ -66,7 +66,7 @@ sleep(10);
 ~~~
 
 ## How to play
-Use followed keys to move pacman for eating food and running away from the ghost!
+Use followed keys to move pacman for eating dot and running away from the ghost!
 
 * -w : move pacman in current direction
 
